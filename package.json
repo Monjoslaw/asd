@@ -1,0 +1,26 @@
+{
+  "name": "discord-music-bot",
+  "version": "1.0.0",
+  "description": "Discord Music Bot sa YouTube, Spotify i Radio podrškom",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "deploy": "node scripts/deploy-commands.js",
+    "postinstall": "npm run deploy"
+  },
+  "keywords": ["discord", "music", "bot", "youtube", "spotify", "radio"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "discord.js": "^14.15.0",
+    "dotenv": "^16.4.5",
+    "ffmpeg-static": "^5.2.0",
+    "libsodium-wrappers": "^0.7.13",
+    "youtubei.js": "^10.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
